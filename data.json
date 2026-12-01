@@ -1,10 +1,10 @@
 {
- "checkedAt": "2026-11-30T04:50:00Z",
+ "checkedAt": "2026-12-01T04:50:00Z",
  "note": "No changes today. IIFT still shows 8 Dec, XAT still closes 6 Dec, and IIT Delhi has not yet posted its 2027 form on its own site.",
  "forms": {
   "cat-2026": {
    "checkNote": "The exam date is confirmed. The later dates are the usual pattern, not announcements.",
-   "checked": "2026-11-29",
+   "checked": "2026-12-01",
    "closes": "2026-09-22",
    "dateStatus": "confirmed",
    "examDate": "2026-11-29",
@@ -139,8 +139,8 @@
    ]
   },
   "iift": {
-   "checkNote": "The IIFT admission page banner (updated 26 Nov) says the last date is 8 Dec 2026, but its Important Dates table still shows 25 Nov, and no closing time is given. Fees are unchanged as of 30 Nov.",
-   "checked": "2026-11-30",
+   "checkNote": "The IIFT admission page banner (page updated 1 Dec) says the last date is 8 Dec 2026, but its Important Dates table still shows 25 Nov, and no closing time is given. Fees are unchanged as of 1 Dec.",
+   "checked": "2026-12-01",
    "closes": "2026-12-08",
    "dateStatus": "confirmed",
    "facts": [
@@ -207,7 +207,7 @@
   },
   "iit-bombay-sjmsom": {
    "checkNote": "SJMSOM's site still shows the 2026-28 schedule and says the last date will be declared soon.",
-   "checked": "2026-11-27",
+   "checked": "2026-12-01",
    "dateStatus": "expected",
    "estCloses": "2027-01-31",
    "estOpens": "2027-01-04",
@@ -262,8 +262,8 @@
    "windowText": "Expected first week to last week of Jan 2027"
   },
   "iit-delhi-dms": {
-   "checkNote": "The DMS MBA admission page still shows an old cycle as of 30 Nov. The 30 Nov opening and 25 Jan closing are reported by Zollege and FindMyCollege, which agree, but are not yet on a 2027 notice from DMS.",
-   "checked": "2026-11-30",
+   "checkNote": "The DMS MBA admission page still shows an old cycle as of 1 Dec. The 30 Nov opening and 25 Jan closing are reported by Zollege and FindMyCollege, which agree, but are not yet on a 2027 notice from DMS.",
+   "checked": "2026-12-01",
    "closes": "2027-01-25",
    "dateStatus": "tentative",
    "facts": [
@@ -340,7 +340,7 @@
   },
   "jbims-mah-cet": {
    "checkNote": "The CET Cell posted a 2027 exam calendar notice on 16 Nov 2026. The exam dates come from CareerIndia, Careers360 and Cracku, which agree. Registration dates are not out yet.",
-   "checked": "2026-11-27",
+   "checked": "2026-12-01",
    "dateStatus": "expected",
    "estCloses": "2027-02-20",
    "estOpens": "2027-01-10",
@@ -588,8 +588,8 @@
    ]
   },
   "xat-xlri": {
-   "checkNote": "Registration close of 6 Dec 2026, the fee, the 3 Jan 2027 exam and the 20 Dec admit card date (tentative) are from the XAT site. No extension was found as of 30 Nov.",
-   "checked": "2026-11-30",
+   "checkNote": "Registration close of 6 Dec 2026, the fee, the 3 Jan 2027 exam and the 20 Dec admit card date (tentative) are from the XAT site. No extension was found as of 1 Dec.",
+   "checked": "2026-12-01",
    "closes": "2026-12-06",
    "dateStatus": "confirmed",
    "examDate": "2027-01-03",

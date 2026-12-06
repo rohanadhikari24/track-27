@@ -1,10 +1,10 @@
 {
- "checkedAt": "2026-12-05T04:55:00Z",
- "note": "No changes today. XAT registration still closes 6 Dec and IIFT still closes 8 Dec.",
+ "checkedAt": "2026-12-06T04:55:00Z",
+ "note": "No changes today. XAT registration closes today (6 Dec) and IIFT closes 8 Dec.",
  "forms": {
   "cat-2026": {
-   "checkNote": "The CAT site could not be read on 5 Dec. The 3 Dec answer key release and the 8 to 10 Dec objection window are reported by NationPress and Careers360, which agree. The result date is not announced.",
-   "checked": "2026-12-05",
+   "checkNote": "The CAT site could not be read on 6 Dec. The 3 Dec answer key release and the 8 to 10 Dec objection window are reported by NationPress and Careers360, which agree. The result date is not announced.",
+   "checked": "2026-12-06",
    "closes": "2026-09-22",
    "dateStatus": "confirmed",
    "examDate": "2026-11-29",
@@ -151,8 +151,8 @@
    ]
   },
   "iift": {
-   "checkNote": "The IIFT home page (updated 4 Dec, checked 5 Dec) says the last date to apply is 8 Dec 2026, with no closing time given. Fees are unchanged.",
-   "checked": "2026-12-05",
+   "checkNote": "The IIFT home page (checked 6 Dec) says the last date to apply is 8 Dec 2026, with no closing time given. Fees are unchanged.",
+   "checked": "2026-12-06",
    "closes": "2026-12-08",
    "dateStatus": "confirmed",
    "facts": [
@@ -218,8 +218,8 @@
    ]
   },
   "iit-bombay-sjmsom": {
-   "checkNote": "SJMSOM's site still shows the 2026-28 schedule as of 5 Dec and has no 2027-29 dates yet.",
-   "checked": "2026-12-05",
+   "checkNote": "No 2027-29 dates from SJMSOM were found as of 6 Dec.",
+   "checked": "2026-12-06",
    "dateStatus": "expected",
    "estCloses": "2027-01-31",
    "estOpens": "2027-01-04",
@@ -274,8 +274,8 @@
    "windowText": "Expected first week to last week of Jan 2027"
   },
   "iit-delhi-dms": {
-   "checkNote": "The DMS MBA admission page still shows an old cycle as of 5 Dec. The 30 Nov opening and 25 Jan closing are reported by Zollege and FindMyCollege, which agree, but are not yet on a 2027 notice from DMS.",
-   "checked": "2026-12-05",
+   "checkNote": "DMS's own MBA (Telecom) Admission Process 2027 page lists the online application from 30 Nov 2026 (tentative) to 25 Jan 2027 and results in the first week of May 2027 (tentative). The main MBA page and the form fee could not be confirmed on the DMS site; Zollege and FindMyCollege report the same dates.",
+   "checked": "2026-12-06",
    "closes": "2027-01-25",
    "dateStatus": "tentative",
    "facts": [
@@ -352,7 +352,7 @@
   },
   "jbims-mah-cet": {
    "checkNote": "The CET Cell posted a 2027 exam calendar notice on 16 Nov 2026. The exam dates come from CareerIndia, Careers360 and Cracku, which agree. Registration dates are not out yet.",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "dateStatus": "expected",
    "estCloses": "2027-02-20",
    "estOpens": "2027-01-10",
@@ -600,8 +600,8 @@
    ]
   },
   "xat-xlri": {
-   "checkNote": "Registration close of 6 Dec 2026, the fee, the 3 Jan 2027 exam and the 20 Dec admit card date (tentative) are from the XAT site. No extension and no closing time were shown as of 5 Dec.",
-   "checked": "2026-12-05",
+   "checkNote": "Registration close of 6 Dec 2026, the fee, the 3 Jan 2027 exam and the 20 Dec admit card date (tentative) are from the XAT site. No extension and no closing time were shown as of 6 Dec.",
+   "checked": "2026-12-06",
    "closes": "2026-12-06",
    "dateStatus": "confirmed",
    "examDate": "2027-01-03",

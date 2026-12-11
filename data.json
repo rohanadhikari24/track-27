@@ -1,10 +1,10 @@
 {
- "checkedAt": "2026-12-06T04:55:00Z",
- "note": "No changes today. XAT registration closes today (6 Dec) and IIFT closes 8 Dec.",
+ "checkedAt": "2026-12-11T04:55:00Z",
+ "note": "XAT registration was extended to 11 Dec (XAT site). IIT Delhi form is open, fee ₹1,600 per programme (two news sites).",
  "forms": {
   "cat-2026": {
-   "checkNote": "The CAT site could not be read on 6 Dec. The 3 Dec answer key release and the 8 to 10 Dec objection window are reported by NationPress and Careers360, which agree. The result date is not announced.",
-   "checked": "2026-12-06",
+   "checkNote": "The CAT site could not be read on 11 Dec. The answer key objection window (8 to 10 Dec) was reported by NationPress and Careers360. The result date is still not announced; news sites expect it in late Dec or early Jan.",
+   "checked": "2026-12-11",
    "closes": "2026-09-22",
    "dateStatus": "confirmed",
    "examDate": "2026-11-29",
@@ -151,8 +151,8 @@
    ]
   },
   "iift": {
-   "checkNote": "The IIFT home page (checked 6 Dec) says the last date to apply is 8 Dec 2026, with no closing time given. Fees are unchanged.",
-   "checked": "2026-12-06",
+   "checkNote": "The IIFT home page said the last date to apply was 8 Dec 2026. No further extension or shortlist notice was found on the IIFT site on 11 Dec. Fees are unchanged.",
+   "checked": "2026-12-11",
    "closes": "2026-12-08",
    "dateStatus": "confirmed",
    "facts": [
@@ -218,8 +218,8 @@
    ]
   },
   "iit-bombay-sjmsom": {
-   "checkNote": "No 2027-29 dates from SJMSOM were found as of 6 Dec.",
-   "checked": "2026-12-06",
+   "checkNote": "SJMSOM's Admission Criteria 2027-29 page lists the start and end dates as TBD as of 11 Dec. The fee is last cycle's figure and not confirmed.",
+   "checked": "2026-12-11",
    "dateStatus": "expected",
    "estCloses": "2027-01-31",
    "estOpens": "2027-01-04",
@@ -240,8 +240,8 @@
    "programme": "MBA",
    "route": "Uses your CAT 2026 score",
    "short": "IIT Bombay",
-   "source": "https://cracku.in/mba-form-2027/",
-   "sourceName": "Cracku",
+   "source": "https://www.som.iitb.ac.in/mba-admission-criteria/",
+   "sourceName": "SJMSOM admission criteria 2027-29",
    "stages": [
     {
      "key": "exam",
@@ -274,8 +274,8 @@
    "windowText": "Expected first week to last week of Jan 2027"
   },
   "iit-delhi-dms": {
-   "checkNote": "DMS's own MBA (Telecom) Admission Process 2027 page lists the online application from 30 Nov 2026 (tentative) to 25 Jan 2027 and results in the first week of May 2027 (tentative). The main MBA page and the form fee could not be confirmed on the DMS site; Zollege and FindMyCollege report the same dates.",
-   "checked": "2026-12-06",
+   "checkNote": "DMS's own MBA (Telecom) page lists the form from 30 Nov 2026 (tentative) to 25 Jan 2027. FindMyCollege (3 Dec) and iQuanta (7 Dec) both report the form is open with a ₹1,600 fee per programme; the main DMS MBA page still shows an old cycle, so the fee is not confirmed officially.",
+   "checked": "2026-12-11",
    "closes": "2027-01-25",
    "dateStatus": "tentative",
    "facts": [
@@ -285,14 +285,14 @@
     },
     {
      "label": "Form fee",
-     "value": "About ₹1,600 last cycle. Not on the DMS site yet"
+     "value": "₹1,600 for one programme, ₹3,200 for MBA and MBA (Telecom) together, as reported by iQuanta and FindMyCollege"
     }
    ],
    "fee": 1600,
-   "feeText": "About ₹1,600 for one programme (last cycle's figure, confirm when the form opens)",
+   "feeText": "₹1,600 for one programme, ₹3,200 for both (₹800 and ₹1,600 for SC, ST and PwD)",
    "group": "tier1",
    "name": "IIT Delhi (DMS)",
-   "notes": "Needs 60% in graduation. Opens the day after CAT, so there is nothing to do before the exam.",
+   "notes": "Needs 60% in graduation. The form is open now and closes 25 Jan 2027. Pay the fee, or the form does not count.",
    "official": false,
    "opens": "2026-11-30",
    "order": 6,
@@ -300,8 +300,8 @@
    "programme": "MBA",
    "route": "Uses your CAT 2026 score",
    "short": "IIT Delhi",
-   "source": "https://zollege.in/news/iit-delhi-mba-admission-2027-dates-announced-apply-by-january-25-alertid-11456",
-   "sourceName": "Zollege and FindMyCollege",
+   "source": "https://articles.findmycollege.com/news/iit-delhi-dms-opens-mba-admissions-2027-29-apply-before-25-january-2027/",
+   "sourceName": "FindMyCollege and iQuanta",
    "stages": [
     {
      "key": "exam",
@@ -351,8 +351,8 @@
    "sourceName": "ISB application deadlines page"
   },
   "jbims-mah-cet": {
-   "checkNote": "The CET Cell posted a 2027 exam calendar notice on 16 Nov 2026. The exam dates come from CareerIndia, Careers360 and Cracku, which agree. Registration dates are not out yet.",
-   "checked": "2026-12-06",
+   "checkNote": "The CET Cell posted a 2027 exam calendar notice on 16 Nov 2026. The exam dates come from CareerIndia, Careers360 and Cracku, which agree. Registration had not opened as of 11 Dec.",
+   "checked": "2026-12-11",
    "dateStatus": "expected",
    "estCloses": "2027-02-20",
    "estOpens": "2027-01-10",
@@ -600,9 +600,9 @@
    ]
   },
   "xat-xlri": {
-   "checkNote": "Registration close of 6 Dec 2026, the fee, the 3 Jan 2027 exam and the 20 Dec admit card date (tentative) are from the XAT site. No extension and no closing time were shown as of 6 Dec.",
-   "checked": "2026-12-06",
-   "closes": "2026-12-06",
+   "checkNote": "The XAT site says registration was extended to 11 Dec 2026, with no closing time shown. The fee (₹2,300 + ₹200 per XLRI programme), the 3 Jan 2027 exam and the 20 Dec admit card date (tentative) are also from the XAT site.",
+   "checked": "2026-12-11",
+   "closes": "2026-12-11",
    "dateStatus": "confirmed",
    "examDate": "2027-01-03",
    "examName": "XAT 2027",
@@ -634,7 +634,7 @@
    "route": "Separate exam: XAT",
    "short": "XLRI",
    "source": "https://xatonline.in/registration",
-   "sourceName": "XAT registration page",
+   "sourceName": "XAT home and registration pages",
    "stages": [
     {
      "date": "2027-01-03",

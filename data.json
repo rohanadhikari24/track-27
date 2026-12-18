@@ -1,10 +1,10 @@
 {
- "checkedAt": "2026-12-12T04:45:00Z",
- "note": "No changes today",
+ "checkedAt": "2026-12-18T04:44:55Z",
+ "note": "IIT Delhi DMS posted interview dates (22 to 26 Feb 2027), the CAT final answer key is due 18 Dec, and ISB now shows Round 3 (closes 17 Jan 2027).",
  "forms": {
   "cat-2026": {
-   "checkNote": "The CAT site could not be read on 12 Dec. The result date is still not announced; MBAUniverse quotes the CAT notification as first week of Jan 2027 (tentative) and expects it around 23 Dec based on past years.",
-   "checked": "2026-12-12",
+   "checkNote": "The CAT site could not be read on 18 Dec. Careers360 and Collegedunia both report an IIM media release setting the final answer key for 18 Dec. The result date is not announced; the bulletin says first week of Jan 2027 (tentative), and MBAUniverse expects around 23 Dec from past years.",
+   "checked": "2026-12-18",
    "closes": "2026-09-22",
    "dateStatus": "confirmed",
    "examDate": "2026-11-29",
@@ -31,8 +31,8 @@
    "programme": "Old six IIMs and IIM Mumbai",
    "route": "One CAT registration covers them all",
    "short": "IIMs (CAT)",
-   "source": "https://www.nationpress.com/all/cat-2026-answer-key-out-objections-till-dec-10",
-   "sourceName": "NationPress and Careers360",
+   "source": "https://news.careers360.com/cat-result-2026-date-live-iim-mba-exam-final-answer-key-out-login-link-iimcat-ac-in-cutoff-percentile-calculator-updates",
+   "sourceName": "Careers360 and Collegedunia",
    "stages": [
     {
      "date": "2026-11-29",
@@ -52,6 +52,15 @@
      "portal": "https://iimcat.ac.in/",
      "time": "11:55 PM",
      "when": "8 Dec, 12 noon to 10 Dec, 11:55 PM"
+    },
+    {
+     "date": "2026-12-18",
+     "dateStatus": "confirmed",
+     "key": "final-answer-key",
+     "kind": "result",
+     "label": "Final answer key",
+     "note": "IIM Indore said in a media release that the final answer key comes out on 18 Dec on the CAT portal. The result date is still not announced.",
+     "portal": "https://iimcat.ac.in/"
     },
     {
      "dateStatus": "tentative",
@@ -151,8 +160,8 @@
    ]
   },
   "iift": {
-   "checkNote": "The IIFT home page said the last date to apply was 8 Dec 2026. No further extension or shortlist notice was found on the IIFT site on 11 Dec. Fees are unchanged.",
-   "checked": "2026-12-11",
+   "checkNote": "The form closed on 8 Dec 2026. IIFT's selection criteria for 2027-29 (Dec 2026) give the weights but no shortlist or interview dates as of 18 Dec. Fees are unchanged.",
+   "checked": "2026-12-18",
    "closes": "2026-12-08",
    "dateStatus": "confirmed",
    "facts": [
@@ -171,6 +180,14 @@
     {
      "label": "Programme fee",
      "value": "₹19.73 lakh for the 2026-28 batch. The 2027-29 figure comes with the offer letter"
+    },
+    {
+     "label": "Shortlist weights",
+     "value": "CAT 75, Class X 5, Class XII 5, graduation 5, work experience 5, gender diversity 5"
+    },
+    {
+     "label": "Final selection",
+     "value": "CAT 40, GD 20, interview 20, academic record 10, work experience 5, gender diversity 5"
     }
    ],
    "fee": 3000,
@@ -218,8 +235,8 @@
    ]
   },
   "iit-bombay-sjmsom": {
-   "checkNote": "SJMSOM's Admission Criteria 2027-29 page lists the start and end dates as TBD as of 12 Dec. The fee is last cycle's figure and not confirmed.",
-   "checked": "2026-12-12",
+   "checkNote": "SJMSOM's Admission Criteria 2027-29 page still lists the start and end dates as TBD as of 18 Dec. The fee is last cycle's figure and not confirmed.",
+   "checked": "2026-12-18",
    "dateStatus": "expected",
    "estCloses": "2027-01-31",
    "estOpens": "2027-01-04",
@@ -274,8 +291,8 @@
    "windowText": "Expected first week to last week of Jan 2027"
   },
   "iit-delhi-dms": {
-   "checkNote": "DMS's own MBA (Telecom) page lists the form from 30 Nov 2026 (tentative) to 25 Jan 2027. FindMyCollege (3 Dec) and iQuanta (7 Dec) both report the form is open with a ₹1,600 fee per programme; the main DMS MBA page still shows an old cycle, so the fee is not confirmed officially.",
-   "checked": "2026-12-12",
+   "checkNote": "The DMS MBA page now shows the 2027-29 cycle: form from 30 Nov 2026 (start marked tentative) to 25 Jan 2027, 23:59 hrs, and interviews on 22 to 26 Feb 2027. The fee is from IIT Delhi's application site.",
+   "checked": "2026-12-18",
    "closes": "2027-01-25",
    "dateStatus": "tentative",
    "facts": [
@@ -285,23 +302,27 @@
     },
     {
      "label": "Form fee",
-     "value": "₹1,600 for one programme, ₹3,200 for MBA and MBA (Telecom) together, as reported by iQuanta and FindMyCollege"
+     "value": "₹1,600 for one programme, ₹3,200 for MBA and MBA (Telecom) together (₹800 and ₹1,600 for SC, ST and PwD)"
+    },
+    {
+     "label": "Programme fee",
+     "value": "About ₹12 lakh for the whole MBA, paid in 4 semester instalments"
     }
    ],
    "fee": 1600,
    "feeText": "₹1,600 for one programme, ₹3,200 for both (₹800 and ₹1,600 for SC, ST and PwD)",
    "group": "tier1",
    "name": "IIT Delhi (DMS)",
-   "notes": "Needs 60% in graduation. The form is open now and closes 25 Jan 2027. Pay the fee, or the form does not count.",
-   "official": false,
+   "notes": "Needs 60% in graduation. The form is open now and closes 25 Jan 2027 at 11:59 PM. Pay the fee, or the form does not count. Interviews are on 22 to 26 Feb 2027.",
+   "official": true,
    "opens": "2026-11-30",
    "order": 6,
    "portal": "https://dms.iitd.ac.in/admission-mba/",
    "programme": "MBA",
    "route": "Uses your CAT 2026 score",
    "short": "IIT Delhi",
-   "source": "https://articles.findmycollege.com/news/iit-delhi-dms-opens-mba-admissions-2027-29-apply-before-25-january-2027/",
-   "sourceName": "FindMyCollege and iQuanta",
+   "source": "https://dms.iitd.ac.in/admission-mba/",
+   "sourceName": "DMS MBA admission page and IIT Delhi application site",
    "stages": [
     {
      "key": "exam",
@@ -317,11 +338,13 @@
      "when": "Not announced"
     },
     {
-     "dateStatus": "expected",
+     "date": "2027-02-22",
+     "dateStatus": "confirmed",
      "key": "interview",
      "kind": "interview",
      "label": "Interview",
-     "when": "To be updated soon, says DMS"
+     "note": "DMS lists interviews on 22 to 26 Feb 2027, Monday to Friday.",
+     "when": "22 to 26 Feb 2027"
     },
     {
      "dateStatus": "tentative",
@@ -333,14 +356,14 @@
    ]
   },
   "isb-pgp": {
-   "checkNote": "Round 2 (6 Dec 2026) and Round 3 (17 Jan 2027) deadlines are from ISB's own deadlines page. The form fee is not shown there, so the fee is not confirmed officially.",
-   "checked": "2026-11-27",
-   "closes": "2026-12-06",
+   "checkNote": "Round 3 (17 Jan 2027) deadline and mid-March decisions are from ISB's own deadlines page, checked 18 Dec. The form fee is not shown there, so the fee is not confirmed officially.",
+   "checked": "2026-12-18",
+   "closes": "2027-01-17",
    "dateStatus": "confirmed",
    "feeText": "About ₹5,000 (confirm on the ISB form)",
    "group": "optional",
    "name": "ISB (PGP)",
-   "notes": "Only worth it if you plan to take the GMAT or GRE. Needs 24 months of full-time work by the programme start. This is Round 2; Round 3 closes 17 Jan 2027. ISB's CAT route (PGP YL) is only for people with under 24 months of work.",
+   "notes": "Only worth it if you plan to take the GMAT or GRE. Needs 24 months of full-time work by the programme start. Round 2 closed on 6 Dec 2026; this is Round 3, which closes 17 Jan 2027 with decisions expected mid-March. ISB's CAT route (PGP YL) is only for people with under 24 months of work.",
    "official": false,
    "order": 10,
    "portal": "https://www.isb.edu/programmes/post-graduate-programmes/pgp-in-management/eligibility-and-requirements",
@@ -351,8 +374,8 @@
    "sourceName": "ISB application deadlines page"
   },
   "jbims-mah-cet": {
-   "checkNote": "The CET Cell posted a 2027 exam calendar notice on 16 Nov 2026. The exam dates come from CareerIndia, Careers360 and Cracku, which agree. No registration start was found as of 12 Dec.",
-   "checked": "2026-12-12",
+   "checkNote": "The CET Cell posted a 2027 exam calendar notice on 16 Nov 2026. The exam dates come from CareerIndia, Careers360 and Cracku, which agree. Registration had not opened as of 18 Dec, per Shiksha (11 Dec).",
+   "checked": "2026-12-18",
    "dateStatus": "expected",
    "estCloses": "2027-02-20",
    "estOpens": "2027-01-10",
@@ -483,8 +506,8 @@
    "sourceName": "PW"
   },
   "snap-sibm-pune": {
-   "checkNote": "Closing date, fee, test dates and result date were read on the SNAP site. SNAP says the bulletin has the final word and dates can change.",
-   "checked": "2026-11-27",
+   "checkNote": "Test dates (13, 19 and 26 Dec) and the 12 Jan 2027 result date were read on the SNAP site on 18 Dec. SNAP says the bulletin has the final word and dates can change.",
+   "checked": "2026-12-18",
    "closes": "2026-11-25",
    "dateStatus": "confirmed",
    "examDate": "2026-12-13",
@@ -600,8 +623,8 @@
    ]
   },
   "xat-xlri": {
-   "checkNote": "The XAT registration page still shows 11 Dec 2026 as the closing date, and no further extension was found on 12 Dec. The fee (₹2,300 + ₹200 per XLRI programme), the 3 Jan 2027 exam and the 20 Dec admit card date (tentative) are also from the XAT site.",
-   "checked": "2026-12-12",
+   "checkNote": "Registration closed on 11 Dec 2026. The XAT site still lists the admit card from 20 Dec 2026 (tentative) and the exam on 3 Jan 2027, 2 PM to 5 PM. The fee (₹2,300 + ₹200 per XLRI programme) is also from the XAT site.",
+   "checked": "2026-12-18",
    "closes": "2026-12-11",
    "dateStatus": "confirmed",
    "examDate": "2027-01-03",

@@ -1,10 +1,10 @@
 {
- "checkedAt": "2026-12-18T04:44:55Z",
- "note": "IIT Delhi DMS posted interview dates (22 to 26 Feb 2027), the CAT final answer key is due 18 Dec, and ISB now shows Round 3 (closes 17 Jan 2027).",
+ "checkedAt": "2026-12-19T04:50:48Z",
+ "note": "No changes today. The CAT final answer key came out on 18 Dec as planned; the result date is still not announced.",
  "forms": {
   "cat-2026": {
-   "checkNote": "The CAT site could not be read on 18 Dec. Careers360 and Collegedunia both report an IIM media release setting the final answer key for 18 Dec. The result date is not announced; the bulletin says first week of Jan 2027 (tentative), and MBAUniverse expects around 23 Dec from past years.",
-   "checked": "2026-12-18",
+   "checkNote": "The CAT site could not be read on 19 Dec. Careers360 and Shiksha both report the final answer key came out on 18 Dec. The result date is not announced; the bulletin says first week of Jan 2027 (tentative), and Collegedunia expects around 23 to 24 Dec from past years.",
+   "checked": "2026-12-19",
    "closes": "2026-09-22",
    "dateStatus": "confirmed",
    "examDate": "2026-11-29",
@@ -59,7 +59,7 @@
      "key": "final-answer-key",
      "kind": "result",
      "label": "Final answer key",
-     "note": "IIM Indore said in a media release that the final answer key comes out on 18 Dec on the CAT portal. The result date is still not announced.",
+     "note": "The final answer key came out on 18 Dec on the CAT portal. 3 of 91 objections were accepted. The result date is still not announced.",
      "portal": "https://iimcat.ac.in/"
     },
     {
@@ -235,8 +235,8 @@
    ]
   },
   "iit-bombay-sjmsom": {
-   "checkNote": "SJMSOM's Admission Criteria 2027-29 page still lists the start and end dates as TBD as of 18 Dec. The fee is last cycle's figure and not confirmed.",
-   "checked": "2026-12-18",
+   "checkNote": "SJMSOM's Admission Criteria 2027-29 page still lists the start and end dates as TBD as of 19 Dec. The fee is last cycle's figure and not confirmed.",
+   "checked": "2026-12-19",
    "dateStatus": "expected",
    "estCloses": "2027-01-31",
    "estOpens": "2027-01-04",
@@ -291,8 +291,8 @@
    "windowText": "Expected first week to last week of Jan 2027"
   },
   "iit-delhi-dms": {
-   "checkNote": "The DMS MBA page now shows the 2027-29 cycle: form from 30 Nov 2026 (start marked tentative) to 25 Jan 2027, 23:59 hrs, and interviews on 22 to 26 Feb 2027. The fee is from IIT Delhi's application site.",
-   "checked": "2026-12-18",
+   "checkNote": "The DMS MBA page on 19 Dec shows the form from 30 Nov 2026 (start marked tentative) to 25 Jan 2027, 23:59 hrs, and interviews on 22 to 26 Feb 2027. No extension notice. The fee is from IIT Delhi's application site.",
+   "checked": "2026-12-19",
    "closes": "2027-01-25",
    "dateStatus": "tentative",
    "facts": [
@@ -375,7 +375,7 @@
   },
   "jbims-mah-cet": {
    "checkNote": "The CET Cell posted a 2027 exam calendar notice on 16 Nov 2026. The exam dates come from CareerIndia, Careers360 and Cracku, which agree. Registration had not opened as of 18 Dec, per Shiksha (11 Dec).",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "dateStatus": "expected",
    "estCloses": "2027-02-20",
    "estOpens": "2027-01-10",
@@ -623,8 +623,8 @@
    ]
   },
   "xat-xlri": {
-   "checkNote": "Registration closed on 11 Dec 2026. The XAT site still lists the admit card from 20 Dec 2026 (tentative) and the exam on 3 Jan 2027, 2 PM to 5 PM. The fee (₹2,300 + ₹200 per XLRI programme) is also from the XAT site.",
-   "checked": "2026-12-18",
+   "checkNote": "Registration closed on 11 Dec 2026. The XAT site on 19 Dec still lists the admit card from 20 Dec 2026 (tentative) and the exam on 3 Jan 2027, 2 PM to 5 PM. The fee (₹2,300 + ₹200 per XLRI programme) is also from the XAT site.",
+   "checked": "2026-12-19",
    "closes": "2026-12-11",
    "dateStatus": "confirmed",
    "examDate": "2027-01-03",

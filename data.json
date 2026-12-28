@@ -1,10 +1,10 @@
 {
- "checkedAt": "2026-12-27T04:46:00Z",
- "note": "No changes today; no IIM shortlist, IIT Bombay form or MAH-CET registration is out yet.",
+ "checkedAt": "2026-12-28T04:51:00Z",
+ "note": "IIT Bombay listed interviews on 10 to 14 Mar 2027 (indicative); IIT Delhi's two sites disagree on the 25 Jan closing time.",
  "forms": {
   "cat-2026": {
-   "checkNote": "The CAT site could not be read directly. Testbook and Shiksha both report the CAT 2026 result came on 23 Dec 2026 on iimcat.ac.in. A search of IIM sites on 27 Dec found admission policies but no 2027-29 shortlist yet.",
-   "checked": "2026-12-27",
+   "checkNote": "The CAT site could not be read directly. Testbook and Shiksha both report the CAT 2026 result came on 23 Dec 2026 on iimcat.ac.in. A search of IIM sites on 28 Dec found admission policies but no 2027-29 shortlist yet.",
+   "checked": "2026-12-28",
    "closes": "2026-09-22",
    "dateStatus": "confirmed",
    "examDate": "2026-11-29",
@@ -97,7 +97,7 @@
   },
   "fms-delhi": {
    "checkNote": "Fee, eligibility and selection weights are from the FMS 2027-29 bulletin. The bulletin does not print the closing date, so 25 Nov comes from MBAUniverse and Careers360. No shortlist or interview dates were on the FMS site as of 26 Dec.",
-   "checked": "2026-12-26",
+   "checked": "2026-12-28",
    "closes": "2026-11-25",
    "dateStatus": "confirmed",
    "facts": [
@@ -164,7 +164,7 @@
   },
   "iift": {
    "checkNote": "The form closed on 8 Dec 2026. IIFT's selection criteria for 2027-29 (Dec 2026) give the weights but no shortlist or interview dates as of 26 Dec. Fees are unchanged.",
-   "checked": "2026-12-26",
+   "checked": "2026-12-28",
    "closes": "2026-12-08",
    "dateStatus": "confirmed",
    "facts": [
@@ -238,8 +238,8 @@
    ]
   },
   "iit-bombay-sjmsom": {
-   "checkNote": "SJMSOM's Admission Criteria 2027-29 page still says start and end dates are to be announced as of 27 Dec. The fee is last cycle's figure and not confirmed.",
-   "checked": "2026-12-27",
+   "checkNote": "The SJMSOM MBA page on 28 Dec still says the form dates are to be announced, and lists offline interviews on 10 to 14 Mar 2027 in a schedule it calls indicative. The fee is last cycle's figure and not confirmed.",
+   "checked": "2026-12-28",
    "dateStatus": "expected",
    "estCloses": "2027-01-31",
    "estOpens": "2027-01-04",
@@ -253,15 +253,15 @@
    "feeText": "About ₹1,600 (expected)",
    "group": "tier1",
    "name": "IIT Bombay (SJMSOM)",
-   "notes": "Needs 60% in graduation. The form usually opens around the CAT result. Exact dates are not out yet.",
+   "notes": "Needs 60% in graduation. The form usually opens around the CAT result. Exact form dates are not out yet. Interviews are planned for 10 to 14 Mar 2027 at the campus (indicative).",
    "official": false,
    "order": 7,
    "portal": "https://www.som.iitb.ac.in/master-of-business-administration-programme/",
    "programme": "MBA",
    "route": "Uses your CAT 2026 score",
    "short": "IIT Bombay",
-   "source": "https://www.som.iitb.ac.in/mba-admission-criteria/",
-   "sourceName": "SJMSOM admission criteria 2027-29",
+   "source": "https://www.som.iitb.ac.in/master-of-business-administration-programme/",
+   "sourceName": "SJMSOM MBA admissions page",
    "stages": [
     {
      "key": "exam",
@@ -277,11 +277,13 @@
      "when": "Not announced"
     },
     {
-     "dateStatus": "expected",
+     "date": "2027-03-10",
+     "dateStatus": "tentative",
      "key": "interview",
      "kind": "interview",
      "label": "Interview",
-     "when": "Not announced"
+     "note": "SJMSOM lists offline interviews on 10 to 14 Mar 2027 and calls the schedule indicative.",
+     "when": "10 to 14 Mar 2027 (indicative)"
     },
     {
      "dateStatus": "expected",
@@ -294,8 +296,8 @@
    "windowText": "Expected first week to last week of Jan 2027"
   },
   "iit-delhi-dms": {
-   "checkNote": "The DMS MBA page on 27 Dec shows the form from 30 Nov 2026 (start marked tentative) to 25 Jan 2027, 23:59 hrs, and interviews on 22 to 26 Feb 2027. No extension notice. The fee is from IIT Delhi's application site.",
-   "checked": "2026-12-27",
+   "checkNote": "On 28 Dec the DMS page says the form closes 25 Jan 2027 at 23:59 hrs, but IIT Delhi's application site says 11:59 AM that day. No extension notice. Interviews 22 to 26 Feb 2027.",
+   "checked": "2026-12-28",
    "closes": "2027-01-25",
    "dateStatus": "tentative",
    "facts": [
@@ -316,7 +318,7 @@
    "feeText": "₹1,600 for one programme, ₹3,200 for both (₹800 and ₹1,600 for SC, ST and PwD)",
    "group": "tier1",
    "name": "IIT Delhi (DMS)",
-   "notes": "Needs 60% in graduation. The form is open now and closes 25 Jan 2027 at 11:59 PM. Pay the fee, or the form does not count. Interviews are on 22 to 26 Feb 2027.",
+   "notes": "Needs 60% in graduation. The form is open now and closes 25 Jan 2027. The DMS page says 11:59 PM but the application site says 11:59 AM, so finish before noon to be safe. Pay the fee, or the form does not count. Interviews are on 22 to 26 Feb 2027.",
    "official": true,
    "opens": "2026-11-30",
    "order": 6,
@@ -377,8 +379,8 @@
    "sourceName": "ISB application deadlines page"
   },
   "jbims-mah-cet": {
-   "checkNote": "The CET Cell posted a 2027 exam calendar notice on 16 Nov 2026. The exam dates come from CareerIndia, Careers360 and Cracku, which agree. No 2027 registration notice was found on the CET Cell site on 27 Dec, and coaching sites still list registration as expected.",
-   "checked": "2026-12-27",
+   "checkNote": "The CET Cell posted a 2027 exam calendar notice on 16 Nov 2026. The exam dates come from CareerIndia, Careers360 and Cracku, which agree. No 2027 registration notice was found on the CET Cell site on 28 Dec.",
+   "checked": "2026-12-28",
    "dateStatus": "expected",
    "estCloses": "2027-02-20",
    "estOpens": "2027-01-10",
@@ -424,7 +426,7 @@
   },
   "mdi-gurgaon": {
    "checkNote": "The MDI page says the form closed 28 Nov 2026 at 17:00 hrs. No shortlist notice was on the MDI site as of 26 Dec.",
-   "checked": "2026-12-26",
+   "checked": "2026-12-28",
    "closes": "2026-11-28",
    "closesTime": "5:00 PM",
    "dateStatus": "confirmed",
@@ -552,7 +554,7 @@
   },
   "spjimr": {
    "checkNote": "The SPJIMR PGDM page shows Admissions Closed for 2027-29. No interview call notice was on the SPJIMR site as of 26 Dec. The form reopens after the CAT result to add the score.",
-   "checked": "2026-12-26",
+   "checked": "2026-12-28",
    "closes": "2026-11-27",
    "dateStatus": "confirmed",
    "facts": [
@@ -627,7 +629,7 @@
   },
   "xat-xlri": {
    "checkNote": "Registration closed on 11 Dec 2026. On 27 Dec the XAT site says the admit card is available to download. Exam 3 Jan 2027, 2 PM to 5 PM. The fee and the new HRM intake are also from the XAT site.",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "closes": "2026-12-11",
    "dateStatus": "confirmed",
    "examDate": "2027-01-03",

@@ -1,10 +1,10 @@
 {
- "checkedAt": "2027-01-01T04:58:00Z",
- "note": "IIT Bombay SJMSOM form is now open, 1 Jan to 31 Jan 2027, 5 PM.",
+ "checkedAt": "2027-01-02T04:45:00Z",
+ "note": "No changes today",
  "forms": {
   "cat-2026": {
-   "checkNote": "The CAT site could not be read directly. Testbook and Shiksha both report the CAT 2026 result came on 23 Dec 2026 on iimcat.ac.in. A search of IIM sites on 1 Jan 2027 found admission policies but no 2027-29 shortlist yet.",
-   "checked": "2027-01-01",
+   "checkNote": "The CAT site could not be read directly. Testbook and Shiksha both report the CAT 2026 result came on 23 Dec 2026 on iimcat.ac.in. A search of IIM sites on 2 Jan 2027 found admission policies but no 2027-29 shortlist yet.",
+   "checked": "2027-01-02",
    "closes": "2026-09-22",
    "dateStatus": "confirmed",
    "examDate": "2026-11-29",
@@ -97,7 +97,7 @@
   },
   "fms-delhi": {
    "checkNote": "Fee, eligibility and selection weights are from the FMS 2027-29 bulletin. The bulletin does not print the closing date, so 25 Nov comes from MBAUniverse and Careers360. No shortlist or interview dates were on the FMS site as of 1 Jan 2027.",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "closes": "2026-11-25",
    "dateStatus": "confirmed",
    "facts": [
@@ -164,7 +164,7 @@
   },
   "iift": {
    "checkNote": "The form closed on 8 Dec 2026. IIFT's selection criteria for 2027-29 (Dec 2026) give the weights but no shortlist or interview dates as of 1 Jan 2027. Fees are unchanged.",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "closes": "2026-12-08",
    "dateStatus": "confirmed",
    "facts": [
@@ -239,7 +239,7 @@
   },
   "iit-bombay-sjmsom": {
    "checkNote": "The SJMSOM MBA page on 1 Jan 2027 says the form opens 1 Jan at 10 AM and closes 31 Jan at 5 PM. It does not state the form fee, so the fee is last cycle's figure.",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "closes": "2027-01-31",
    "closesTime": "5:00 PM",
    "dateStatus": "confirmed",
@@ -296,8 +296,8 @@
    ]
   },
   "iit-delhi-dms": {
-   "checkNote": "On 1 Jan 2027 IIT Delhi's application site still says the form closes 25 Jan 2027 until 11:59 AM IST, while the DMS page has said 23:59 hrs. No extension notice. Interviews 22 to 26 Feb 2027.",
-   "checked": "2027-01-01",
+   "checkNote": "On 2 Jan 2027 IIT Delhi's application site still says the form closes 25 Jan 2027 until 11:59 AM IST, while the DMS page has said 23:59 hrs. No extension notice. Interviews 22 to 26 Feb 2027.",
+   "checked": "2027-01-02",
    "closes": "2027-01-25",
    "dateStatus": "tentative",
    "facts": [
@@ -362,7 +362,7 @@
   },
   "isb-pgp": {
    "checkNote": "Round 3 (17 Jan 2027) deadline and mid-March decisions are from ISB's own deadlines page, checked 1 Jan 2027. The form fee is not shown there, so the fee is not confirmed officially.",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "closes": "2027-01-17",
    "dateStatus": "confirmed",
    "feeText": "About ₹5,000 (confirm on the ISB form)",
@@ -380,7 +380,7 @@
   },
   "jbims-mah-cet": {
    "checkNote": "The CET Cell posted a 2027 exam calendar notice on 16 Nov 2026. The exam dates come from CareerIndia, Careers360 and Cracku, which agree. No 2027 registration notice was found on the CET Cell site on 1 Jan 2027.",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "dateStatus": "expected",
    "estCloses": "2027-02-20",
    "estOpens": "2027-01-10",
@@ -426,7 +426,7 @@
   },
   "mdi-gurgaon": {
    "checkNote": "The MDI page says the form closed 28 Nov 2026 at 17:00 hrs. No shortlist notice was found on the MDI site as of 1 Jan 2027.",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "closes": "2026-11-28",
    "closesTime": "5:00 PM",
    "dateStatus": "confirmed",
@@ -554,7 +554,7 @@
   },
   "spjimr": {
    "checkNote": "The SPJIMR PGDM page shows Admissions Closed for 2027-29. No interview call notice was found on the SPJIMR site as of 1 Jan 2027. The form reopens after the CAT result to add the score.",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "closes": "2026-11-27",
    "dateStatus": "confirmed",
    "facts": [
@@ -628,8 +628,8 @@
    ]
   },
   "xat-xlri": {
-   "checkNote": "Registration closed on 11 Dec 2026. On 31 Dec the XAT site still shows the exam on 3 Jan 2027, 2 PM to 5 PM, and says the admit card is available. No result date is posted yet. The fee and the new HRM intake are also from the XAT site.",
-   "checked": "2027-01-01",
+   "checkNote": "Registration closed on 11 Dec 2026. On 2 Jan the XAT site still shows the exam on 3 Jan 2027, 2 PM to 5 PM, and says the admit card is available. No result date is posted yet. The fee and the new HRM intake are also from the XAT site.",
+   "checked": "2027-01-02",
    "closes": "2026-12-11",
    "dateStatus": "confirmed",
    "examDate": "2027-01-03",
